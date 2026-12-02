@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MORAKBIT STUDIO</title>
+<meta name="description" content="MORAKBIT STUDIO — 모바일 게임 개발사. TURNLINE(턴라인) 블록 퍼즐. · Mobile game studio.">
+<link rel="canonical" href="https://morakbit.github.io/">
 <style>
 :root { --bg:#ffffff; --fg:#1d1f24; --muted:#5d6370; --line:#e3e5ea; --accent:#2f6fde; --card:#f5f6f8; }
 @media (prefers-color-scheme: dark) { :root { --bg:#14161a; --fg:#e8eaee; --muted:#9aa1ad; --line:#2a2e35; --accent:#7aa7ff; --card:#1c1f24; } }
@@ -22,6 +24,17 @@ section + section { border-top:1px solid var(--line); margin-top:48px; padding-t
 .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
 .card h2 { margin-top:0; }
 footer { color:var(--muted); font-size:13px; margin-top:48px; }
+.hero { display:flex; align-items:center; gap:16px; margin:8px 0 16px; }
+.hero img { width:88px; height:88px; border-radius:20px; flex:none; }
+.hero h1 { margin:0 0 4px; }
+.hero p { margin:0; color:var(--muted); font-size:14px; }
+.lead { font-size:18px; font-weight:600; margin:0 0 16px; }
+.badge { display:inline-block; margin:0 0 20px; }
+.badge img { height:64px; width:auto; display:block; }
+.feature { width:100%; height:auto; border-radius:12px; display:block; margin:0 0 20px; }
+.shots { display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 0 12px; margin:20px 0 8px; }
+.shots img { height:360px; width:auto; border-radius:12px; border:1px solid var(--line); flex:none; scroll-snap-align:start; }
+@media (max-width: 480px) { .shots img { height:300px; } .hero img { width:72px; height:72px; } }
 </style>
 </head>
 <body>
@@ -29,8 +42,8 @@ footer { color:var(--muted); font-size:13px; margin-top:48px; }
 <header><span class="home">MORAKBIT STUDIO</span></header>
 <h1>MORAKBIT STUDIO</h1>
 <p>모바일 게임을 만듭니다. · We make mobile games.</p>
-<div class="card"><h2>TURNLINE</h2>
-<p><a href="turnline/privacy/">개인정보처리방침</a> · <a href="turnline/privacy/#en">Privacy Policy</a></p></div>
+<div class="card"><img src="turnline/img/icon.png" width="56" height="56" alt="" style="border-radius:14px;float:right;margin-left:12px"><h2><a href="turnline/">TURNLINE: 블록 퍼즐</a></h2>
+<p><a href="turnline/">게임 소개</a> · <a href="turnline/en/">About</a> · <a href="turnline/privacy/">개인정보처리방침</a> · <a href="turnline/privacy/#en">Privacy Policy</a></p></div>
 <div class="card"><h2>Foldwing</h2>
 <p><a href="foldwing/privacy/">개인정보처리방침</a> · <a href="foldwing/privacy/#en">Privacy Policy</a></p></div>
 <p>문의 · Contact: <a href="mailto:eunyu.family0@gmail.com">eunyu.family0@gmail.com</a></p>

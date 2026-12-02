@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morakbit.github.io/sitemap.xml

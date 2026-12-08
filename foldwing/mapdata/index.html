@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foldwing 지도 자료 · Map data</title>
+<style>
+:root { --bg:#ffffff; --fg:#1d1f24; --muted:#5d6370; --line:#e3e5ea; --accent:#2f6fde; --card:#f5f6f8; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14161a; --fg:#e8eaee; --muted:#9aa1ad; --line:#2a2e35; --accent:#7aa7ff; --card:#1c1f24; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:12px; margin-bottom:24px; }
+header a.home { color:var(--muted); text-decoration:none; font-weight:600; letter-spacing:.04em; font-size:14px; }
+nav a { color:var(--accent); text-decoration:none; margin-left:12px; font-size:14px; }
+h1 { font-size: 26px; line-height:1.35; margin: 8px 0 20px; }
+h2 { font-size: 17px; margin: 28px 0 6px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+a { color: var(--accent); word-break: break-all; }
+section + section { border-top:1px solid var(--line); margin-top:48px; padding-top:24px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+.card h2 { margin-top:0; }
+footer { color:var(--muted); font-size:13px; margin-top:48px; }
+.hero { display:flex; align-items:center; gap:16px; margin:8px 0 16px; }
+.hero img { width:88px; height:88px; border-radius:20px; flex:none; }
+.hero h1 { margin:0 0 4px; }
+.hero p { margin:0; color:var(--muted); font-size:14px; }
+.lead { font-size:18px; font-weight:600; margin:0 0 16px; }
+.badge { display:inline-block; margin:0 0 20px; }
+.badge img { height:64px; width:auto; display:block; }
+.feature { width:100%; height:auto; border-radius:12px; display:block; margin:0 0 20px; }
+.shots { display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 0 12px; margin:20px 0 8px; }
+.shots img { height:360px; width:auto; border-radius:12px; border:1px solid var(--line); flex:none; scroll-snap-align:start; }
+@media (max-width: 480px) { .shots img { height:300px; } .hero img { width:72px; height:72px; } }
+</style>
+</head>
+<body>
+<main>
+<header><a class="home" href="../../">MORAKBIT STUDIO</a>
+<nav><a href="#ko">한국어</a><a href="#en">English</a></nav></header>
+<section id="ko" lang="ko">
+<h1>Foldwing 여행 모드 지도 자료</h1>
+<p>Foldwing의 여행 모드(스탬프 투어)는 실제 동네를 줄여 만든 3D 지도 위를 날아요. 이 지도의 땅 그림(해안선 · 바다 · 모래사장 · 공원 · 숲 · 운동장 · 못 · 물길 · 길 · 부두 · 철길 · 궁궐 마당 · 담)과 다리 · 등대 · 이름 붙은 곳의 자리는 OpenStreetMap 자료로 만들었어요.</p>
+<p>아래 파일은 앱에 넣은 지역마다, 그 OpenStreetMap 자료를 게임에 쓴 모습 그대로(종류를 고르고 선을 줄인 뒤) 담은 GeoJSON이에요. Open Database License(ODbL) 1.0으로 공개해요. © OpenStreetMap contributors</p>
+<p>만든 법: ① Overpass API로 지역 상자 안의 OSM 자료를 받아요(받은 때 = 파일의 osm_base). ② 태그로 종류를 나눠요(파일의 layer). ③ 선은 실제 0.6~2 m 안에서 점을 줄여요(Douglas-Peucker). ④ 길에는 종류마다 그리는 폭(width_m)을 붙여요. ⑤ 게임은 이 층으로 땅 그림을 칠하고, 숲 · 공원 안에 나무를 놓고, 이름 붙은 곳 가까이에 도장을 두고, 실제의 1/3 크기로 줄여요.</p>
+<p>건물(국토교통부 GIS건물통합정보, 공공누리 제1유형)과 지형(SRTM, USGS)은 OpenStreetMap 자료가 아니라서 이 파일에 없어요.</p>
+<ul>
+<li><a href="gwangalli.geojson">gwangalli.geojson</a> — 부산 광안리 · 774개 · 211 KB · OSM 2026-12-03</li>
+<li><a href="gwanghwamun.geojson">gwanghwamun.geojson</a> — 서울 광화문 · 경복궁 (준비 중) · 3,094개 · 1,002 KB · OSM 2026-12-04</li>
+<li><a href="haeundae.geojson">haeundae.geojson</a> — 부산 해운대 (준비 중) · 635개 · 187 KB · OSM 2026-12-04</li>
+</ul>
+<p><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
+</section>
+<section id="en" lang="en">
+<h1>Foldwing Travel mode map data</h1>
+<p>Travel mode (Stamp Tour) in Foldwing lets you fly over scaled-down 3D maps of real neighborhoods. The ground of these maps (coastline, sea, beaches, parks, woods, pitches, ponds, waterways, roads, piers, railways, palace grounds, walls) and the positions of bridges, lighthouses and named places come from OpenStreetMap data.</p>
+<p>The files below hold, for each area in the app, that OpenStreetMap data as the game uses it (after choosing feature types and simplifying lines), in GeoJSON. They are made available under the Open Database License (ODbL) 1.0. © OpenStreetMap contributors</p>
+<p>How it was made: (1) OSM data inside the area box was downloaded with the Overpass API (time = osm_base in each file). (2) Features were sorted into types by their tags (layer). (3) Lines were simplified to within 0.6–2 m (Douglas-Peucker). (4) Roads got a drawing width per road type (width_m). (5) The game paints its ground texture from these layers, places trees inside woods and parks, puts stamps near named places, and scales everything to 1/3 of real size.</p>
+<p>Buildings (Ministry of Land, Infrastructure and Transport of Korea, GIS building integrated data, KOGL Type 1) and terrain (SRTM, USGS) are not OpenStreetMap data, so they are not in these files.</p>
+<ul>
+<li><a href="gwangalli.geojson">gwangalli.geojson</a> — Gwangalli, Busan · 774 features · 211 KB · OSM 2026-12-03</li>
+<li><a href="gwanghwamun.geojson">gwanghwamun.geojson</a> — Gwanghwamun and Gyeongbokgung, Seoul (coming later) · 3,094 features · 1,002 KB · OSM 2026-12-04</li>
+<li><a href="haeundae.geojson">haeundae.geojson</a> — Haeundae, Busan (coming later) · 635 features · 187 KB · OSM 2026-12-04</li>
+</ul>
+<p><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
+</section>
+<footer>© MORAKBIT STUDIO</footer>
+</main>
+</body>
+</html>

@@ -629,6 +629,8 @@
 {"type":"Feature","properties":{"layer":"waterway","width_m":4.0},"geometry":{"type":"LineString","coordinates":[[129.1533732,35.1578946],[129.1524506,35.1574146],[129.1509891,35.1568111]]}},
 {"type":"Feature","properties":{"layer":"lighthouse"},"geometry":{"type":"Point","coordinates":[129.1525864,35.1521623]}},
 {"type":"Feature","properties":{"layer":"named_building","name":"해운대유람선"},"geometry":{"type":"Point","coordinates":[129.1706206,35.1584188]}},
+{"type":"Feature","properties":{"layer":"bridge","osm_way":382760780},"geometry":{"type":"LineString","coordinates":[[129.1303288,35.1652784],[129.1313781,35.1639744],[129.1320078,35.1632126]]}},
+{"type":"Feature","properties":{"layer":"bridge","osm_way":77488336},"geometry":{"type":"LineString","coordinates":[[129.1320078,35.1632126],[129.1325671,35.1625359],[129.1331997,35.1618382],[129.1338592,35.1610622]]}},
 {"type":"Feature","properties":{"layer":"bridge","osm_way":382760168},"geometry":{"type":"LineString","coordinates":[[129.134438,35.1606289],[129.1350954,35.1597649],[129.1357061,35.158968],[129.1358012,35.1588261]]}},
 {"type":"Feature","properties":{"layer":"bridge","osm_way":382760156},"geometry":{"type":"LineString","coordinates":[[129.1358012,35.1588261],[129.1360011,35.1585908],[129.1363599,35.1580722],[129.136498,35.1578789],[129.1367548,35.1573253],[129.1369539,35.1567442],[129.1370081,35.1562436],[129.1369836,35.1557258],[129.136886,35.1551932],[129.1366969,35.154712],[129.1363892,35.1541649],[129.1314637,35.148996]]}},
 {"type":"Feature","properties":{"layer":"bridge","osm_way":580959059},"geometry":{"type":"LineString","coordinates":[[129.1314637,35.148996],[129.12527,35.1425428]]}},
